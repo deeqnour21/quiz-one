@@ -51,11 +51,29 @@ print(f"my name is {NAME}, my age is {AGE}, my city is {CITY}")
 
 #simple user
 
-name = str(input("enter your name "))
-age = int(input("enter your age "))
-city = str(input("enter your city "))
+# name = str(input("enter your name "))
+# age = int(input("enter your age "))
+# city = str(input("enter your city "))
 
-age = age + 3
+# age = age + 3
 
-print(f"my name is {name} im {age} old my city is {city}")
+# print(f"my name is {name} im {age} old my city is {city}")
 
+# username = input("enter your username:")
+# passw = input("enter your pass:")
+
+# if username == "admin" and passw =="123":
+
+#     print("succussful")
+# else:
+#     print("invalid")
+
+    #operators
+
+num1 = int(input("enter num1 "))
+num2= int(input("enter num2 "))
+
+print(f"add {num1+num2}, multipy {num1 * num2}")
+
+
+    
